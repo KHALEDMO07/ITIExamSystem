@@ -1,0 +1,6 @@
+@ITIExamSystem_HostAddress = http://localhost:5266
+
+GET {{ITIExamSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

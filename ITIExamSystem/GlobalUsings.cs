@@ -1,0 +1,11 @@
+﻿global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+global using Microsoft.AspNetCore.Authorization;
+global using APICourse.Abstractions.Consts;
+global using Microsoft.AspNetCore.Identity;
+global using System.Reflection;
+global using Mapster;
+global using Microsoft.AspNetCore.Identity.UI.Services;
+global using ITIExamSystem.Abstractions;

@@ -1,0 +1,124 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ITIExamSystem</name>
+    </assembly>
+    <members>
+        <member name="M:ITIExamSystem.Controllers.AuthController.LoginAsync(ITIExamSystem.Contracts.LoginRequest)">
+            <summary>
+            Login 
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.BranchesController.getInstructorBranchesAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Instructor Branches
+            </summary>
+            <param name="InstructorId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.CoursesController.getTrackCoursesAsync(System.Int32,System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Courses Teached by instructor in specifc track
+            </summary>
+            <param name="InstructorId"></param>
+            <param name="BranchId"></param>
+            <param name="TrackId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.CoursesController.getInstructorCoursesAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Instructor Courses
+            </summary>
+            <param name="InstructorId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.CoursesController.getStudentCoursesAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            get student courses
+            </summary>
+            <param name="StudentId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.CoursesController.getCourseByIdAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Course By Id
+            </summary>
+            <param name="courseId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.CreateExamAsync(ITIExamSystem.Contracts.GenerateExam,System.Threading.CancellationToken)">
+            <summary>
+            Add Exam By Instructor
+            </summary>
+            <param name="request"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.SaveExamAnswer(System.Int32,System.Int32,ITIExamSystem.Contracts.ExamAnswerRequest,System.Threading.CancellationToken)">
+            <summary>
+            Save Exam Answers to specific student(when the student submits exam or the timer ends)
+            </summary>
+            <param name="StudentId"></param>
+            <param name="ExamId"></param>
+            <param name="request"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.getCourseExams(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            get course exams
+            </summary>
+            <param name="courseId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.getRandomExam(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            get random exam for student
+            </summary>
+            <param name="courseId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.getExamByIdAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Exam By Id
+            </summary>
+            <param name="ExamId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.getStudentExamsAsync(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Student Exams (all student exams in all courses)
+            </summary>
+            <param name="StudentId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.ExamsController.getExamByIdAsyncV2(System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            Get Exam By Id(Instructor)
+            </summary>
+            <param name="ExamId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+        <member name="M:ITIExamSystem.Controllers.TracksController.getInstructorTracksPerBranch(System.Int32,System.Int32,System.Threading.CancellationToken)">
+            <summary>
+            get instructor tracks per branch
+            </summary>
+            <param name="InstructorId"></param>
+            <param name="BranchId"></param>
+            <param name="cancellationToken"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

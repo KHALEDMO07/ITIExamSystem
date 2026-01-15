@@ -1,0 +1,277 @@
+[
+  {
+    "ContainingType": "ITIExamSystem.Controllers.AuthController",
+    "Method": "LoginAsync",
+    "RelativePath": "api/Auth/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ITIExamSystem.Contracts.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "getCourseExams",
+    "RelativePath": "api/Courses/{CourseId}/Exams",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "courseId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.CoursesController",
+    "Method": "getCourseByIdAsync",
+    "RelativePath": "api/Courses/{CourseId}/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "courseId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "CreateExamAsync",
+    "RelativePath": "api/Courses/Exams/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ITIExamSystem.Contracts.GenerateExam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "getExamByIdAsyncV2",
+    "RelativePath": "api/Exams/{ExamId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ExamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "getExamByIdAsync",
+    "RelativePath": "api/Exams/{ExamId}/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ExamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.BranchesController",
+    "Method": "getInstructorBranchesAsync",
+    "RelativePath": "api/Instructors/{InstructorId}/Branches",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InstructorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.TracksController",
+    "Method": "getInstructorTracksPerBranch",
+    "RelativePath": "api/Instructors/{InstructorId}/Branches/{BranchId}/Tracks",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InstructorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "BranchId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.CoursesController",
+    "Method": "getTrackCoursesAsync",
+    "RelativePath": "api/Instructors/{InstructorId}/Branches/{BranchId}/Tracks/{TrackId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InstructorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "BranchId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "TrackId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.CoursesController",
+    "Method": "getInstructorCoursesAsync",
+    "RelativePath": "api/Instructors/{InstructorId}/Courses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "InstructorId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.CoursesController",
+    "Method": "getStudentCoursesAsync",
+    "RelativePath": "api/Students/{StudentId}/Courses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StudentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "getRandomExam",
+    "RelativePath": "api/Students/{StudentId}/Courses/{CourseId}/getRandomExam",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StudentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "courseId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "getStudentExamsAsync",
+    "RelativePath": "api/Students/{StudentId}/Exams",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StudentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "SaveExamAnswer",
+    "RelativePath": "api/Students/{StudentId}/Exams/{ExamId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StudentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "ExamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "ITIExamSystem.Contracts.ExamAnswerRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ITIExamSystem.Controllers.ExamsController",
+    "Method": "getExamDetailsAsync",
+    "RelativePath": "api/Students/{StudentId}/Exams/{ExamID}/getExamDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StudentId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "ExamId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
